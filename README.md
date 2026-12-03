@@ -80,13 +80,7 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 4. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the Application
+### 4. Run the Application
 
 ```bash
 python main.py
